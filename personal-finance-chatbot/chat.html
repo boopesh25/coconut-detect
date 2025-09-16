@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat • Personal Finance Chatbot</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo">💬</div>
+          <div class="brand-text">
+            <h1>Chat</h1>
+            <p class="subtitle">Demographic-aware financial assistant</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="./index.html" class="nav-link">Home</a>
+          <a href="./chat.html" class="nav-link active">Chat</a>
+          <a href="./budget.html" class="nav-link">Budget Summary</a>
+          <a href="./insights.html" class="nav-link">Spending Insights</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Ask about savings, taxes, or investments</h2>
+          <div class="controls">
+            <label for="persona">Audience</label>
+            <select id="persona">
+              <option value="student">Student</option>
+              <option value="professional">Professional</option>
+            </select>
+          </div>
+        </div>
+        <div id="chat-window" class="chat-window" aria-live="polite"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="Type your question..." autocomplete="off" />
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+        <p class="hint">
+          This is a front-end prototype. Connect IBM Watson in <code>assets/js/services/ibmClient.js</code>.
+        </p>
+      </section>
+    </main>
+
+    <script src="./assets/js/services/ibmClient.js"></script>
+    <script src="./assets/js/chat.js"></script>
+  </body>
+  </html>
+

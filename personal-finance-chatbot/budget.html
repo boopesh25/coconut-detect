@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Budget Summary • Personal Finance Chatbot</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <div class="logo">💬</div>
+          <div class="brand-text">
+            <h1>Budget Summary</h1>
+            <p class="subtitle">AI-generated, simple and clear</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="./index.html" class="nav-link">Home</a>
+          <a href="./chat.html" class="nav-link">Chat</a>
+          <a href="./budget.html" class="nav-link active">Budget Summary</a>
+          <a href="./insights.html" class="nav-link">Spending Insights</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Enter your monthly numbers</h2>
+        </div>
+        <form id="budget-form" class="grid two-col">
+          <label> Income <input type="number" id="income" min="0" step="0.01" placeholder="e.g., 3500" /> </label>
+          <label> Rent/Mortgage <input type="number" id="housing" min="0" step="0.01" placeholder="e.g., 1200" /> </label>
+          <label> Utilities <input type="number" id="utilities" min="0" step="0.01" placeholder="e.g., 150" /> </label>
+          <label> Groceries <input type="number" id="groceries" min="0" step="0.01" placeholder="e.g., 300" /> </label>
+          <label> Transport <input type="number" id="transport" min="0" step="0.01" placeholder="e.g., 100" /> </label>
+          <label> Other <input type="number" id="other" min="0" step="0.01" placeholder="e.g., 200" /> </label>
+          <div class="full">
+            <button class="btn btn-primary" type="submit">Generate Summary</button>
+          </div>
+        </form>
+        <div id="budget-output" class="output"></div>
+        <p class="hint">Prototype: replace summary generation with IBM GenAI API in <code>assets/js/services/ibmClient.js</code>.</p>
+      </section>
+    </main>
+
+    <script src="./assets/js/services/ibmClient.js"></script>
+    <script src="./assets/js/budget.js"></script>
+  </body>
+  </html>
+

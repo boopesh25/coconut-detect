@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Personal Finance Chatbot • README</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body class="container" style="padding:24px">
+    <h1>Personal Finance Chatbot (Prototype Web)</h1>
+    <p>This is a static prototype website for the Personal Finance Chatbot project. It demonstrates:</p>
+    <ul>
+      <li>Personalized financial guidance chat with student/professional tone toggle</li>
+      <li>AI-generated budget summaries (stubbed)</li>
+      <li>Spending insights from CSV (stubbed)</li>
+    </ul>
+    <h2>Quick start</h2>
+    <pre>python3 -m http.server 8000  # then open http://localhost:8000
+# or
+npx serve .</pre>
+    <h2>Pages</h2>
+    <ul>
+      <li><code>index.html</code> – Landing and problem statement</li>
+      <li><code>chat.html</code> – Chat with demographic-aware tone</li>
+      <li><code>budget.html</code> – Budget summary generator</li>
+      <li><code>insights.html</code> – Spending insights from CSV</li>
+    </ul>
+    <h2>IBM integration</h2>
+    <ol>
+      <li>Copy <code>ibm-config.sample.js</code> to <code>ibm-config.js</code> and fill values.</li>
+      <li>Replace stubs in <code>assets/js/services/ibmClient.js</code> with real SDK calls.</li>
+      <li>Prefer a backend proxy to keep secrets server-side.</li>
+    </ol>
+    <h2>CSV format</h2>
+    <p>Headers: <code>date,description,category,amount</code></p>
+    <p class="hint">Prototype for demonstration. Not financial advice.</p>
+    <p><a class="btn" href="./index.html">Back to site</a></p>
+  </body>
+  </html>
+

@@ -1,0 +1,82 @@
+:root {
+  --bg: #0b1220;
+  --panel: #111a2b;
+  --muted: #95a1b2;
+  --text: #e6eef8;
+  --primary: #4f8cff;
+  --primary-600: #3b6dd1;
+  --accent: #22c55e;
+  --border: #22314b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: radial-gradient(1200px 800px at 80% -10%, #1a2a46, transparent), var(--bg);
+  color: var(--text);
+}
+
+.container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(11,18,32,0.8); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.brand { display: flex; align-items: center; gap: 12px; }
+.logo { font-size: 22px; }
+.brand-text h1 { margin: 0; font-size: 18px; }
+.brand-text .subtitle { margin: 0; color: var(--muted); font-size: 12px; }
+.nav { display: flex; gap: 14px; }
+.nav-link { color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px; }
+.nav-link.active, .nav-link:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+
+.hero { padding: 56px 0; }
+.hero-inner { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px; align-items: center; }
+.hero-copy h2 { margin-top: 0; font-size: 36px; }
+.cta-row { display: flex; gap: 12px; margin-top: 16px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--border); color: var(--text); background: #0e1626; text-decoration: none; cursor: pointer; }
+.btn-primary { background: var(--primary); border-color: var(--primary-600); }
+.btn-primary:hover { background: var(--primary-600); }
+.btn-secondary:hover { background: #122036; }
+
+.card { background: linear-gradient(180deg, #13223b, #0f1a2c); border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+.card-header { font-weight: 600; margin-bottom: 8px; }
+.checklist { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.checklist li { display: flex; gap: 8px; align-items: flex-start; color: var(--text); }
+.checklist span { color: var(--accent); }
+
+.problem, .solutions { padding: 26px 0; }
+.solutions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.solution-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+
+.site-footer { border-top: 1px solid var(--border); margin-top: 40px; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; padding: 16px 0; color: var(--muted); }
+.footer-links a { color: var(--muted); text-decoration: none; margin-left: 12px; }
+.footer-links a:hover { color: var(--text); }
+
+.panel { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; margin: 22px 0; padding: 16px; }
+.panel-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.controls { display: flex; align-items: center; gap: 10px; }
+select, input[type="text"], input[type="number"] { background: #0f1a2c; border: 1px solid var(--border); color: var(--text); padding: 10px; border-radius: 10px; }
+label { display: grid; gap: 6px; color: var(--muted); }
+.grid.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.full { grid-column: 1/-1; }
+.output { background: #0f1a2c; border: 1px dashed var(--border); border-radius: 12px; padding: 14px; margin-top: 12px; white-space: pre-wrap; }
+.hint { color: var(--muted); font-size: 12px; margin-top: 8px; }
+
+.chat-window { height: 420px; overflow: auto; background: #0f1a2c; border: 1px solid var(--border); border-radius: 12px; padding: 12px; display: grid; gap: 10px; }
+.chat-form { display: grid; grid-template-columns: 1fr auto; gap: 10px; margin-top: 10px; }
+.msg { display: inline-block; max-width: 76%; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--border); }
+.msg.user { background: #122036; margin-left: auto; }
+.msg.bot { background: #152744; }
+.meta { color: var(--muted); font-size: 12px; margin-bottom: 6px; }
+
+@media (max-width: 860px) {
+  .hero-inner { grid-template-columns: 1fr; }
+}
+
